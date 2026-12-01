@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Porcentagem</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <h1>Calculadora de porcentagem</h1>
+    <p class="description">Informe um valor e a porcentagem para calcular.</p>
+
+    <form id="calculator-form">
+      <label for="value">Valor</label>
+      <input
+        id="value"
+        name="value"
+        type="number"
+        min="0"
+        step="any"
+        placeholder="Ex.: 250"
+        required
+      >
+
+      <label for="percentage">Porcentagem (%)</label>
+      <input
+        id="percentage"
+        name="percentage"
+        type="number"
+        min="0"
+        step="any"
+        placeholder="Ex.: 15"
+        required
+      >
+
+      <button type="submit">Calcular</button>
+    </form>
+
+    <p id="result" class="result" aria-live="polite">O resultado aparecerá aqui.</p>
+  </main>
+</body>
+</html>
